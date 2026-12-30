@@ -8,6 +8,16 @@ David Thatcher and I built it as a two-person team for CS 3550 at the University
 
 > This repository is a project showcase. It describes the project and our work on it, and does not contain the source code.
 
+## Screenshots
+
+| Hot Take Tournament | Ordering Challenge |
+| --- | --- |
+| ![Live results of a hot take vote, with agree leading 55% to 45%](screenshots/hot-take-tournament.png) | ![Game board for ranking five pizza toppings by popularity](screenshots/ordering-challenge.png) |
+| **Leaderboard** | **Demographic Explorer** |
+| ![All-time leaderboard with points, averages and perfect games](screenshots/leaderboard.png) | ![Charts splitting users by operating system and showing how they answered](screenshots/demographic-explorer.png) |
+
+*Screenshots use sample data.*
+
 ## Features
 
 ### For players
@@ -19,7 +29,7 @@ David Thatcher and I built it as a two-person team for CS 3550 at the University
 | **Leaderboard** | See all-time points, averages and perfect games for the Ordering Challenge |
 | **Answer Questions** | Give one free-form answer to each approved question |
 | **My Questions** | Draft questions, submit them for approval and follow their review status |
-| **Demographics** | Fill in an optional-friendly profile that lets the app compare groups |
+| **Demographics** | Share a few details about yourself, most of them optional, so the app can compare groups |
 
 ### For administrators
 
